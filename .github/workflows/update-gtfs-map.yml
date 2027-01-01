@@ -1,13 +1,8 @@
 name: Update GTFS trip map
 
 on:
+  # Standby: manual execution only. Scheduled and push triggers disabled.
   workflow_dispatch:
-  schedule:
-    - cron: "17 3 * * *"
-  push:
-    paths:
-      - ".github/workflows/update-gtfs-map.yml"
-      - "scripts/build_gtfs_map.py"
 
 permissions:
   contents: write
